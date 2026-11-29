@@ -1,0 +1,701 @@
+{
+ "schema_version": 2,
+ "releases": [
+  {
+   "version": "2.0.0",
+   "change_kind": "framework",
+   "date": "2026-10-04"
+  },
+  {
+   "version": "2.1.0",
+   "change_kind": "specification",
+   "date": "2026-10-05"
+  },
+  {
+   "version": "2.1.1",
+   "change_kind": "design",
+   "date": "2026-10-05"
+  },
+  {
+   "version": "2.1.2",
+   "change_kind": "design",
+   "date": "2026-10-08"
+  },
+  {
+   "version": "2.1.3",
+   "change_kind": "design",
+   "date": "2026-10-08"
+  },
+  {
+   "version": "2.1.4",
+   "change_kind": "design",
+   "date": "2026-10-09"
+  },
+  {
+   "version": "2.1.5",
+   "change_kind": "design",
+   "date": "2026-10-09"
+  },
+  {
+   "version": "2.1.6",
+   "change_kind": "design",
+   "date": "2026-10-09"
+  },
+  {
+   "version": "2.1.7",
+   "change_kind": "design",
+   "date": "2026-10-09"
+  },
+  {
+   "version": "2.1.8",
+   "change_kind": "design",
+   "date": "2026-10-09"
+  },
+  {
+   "version": "2.1.9",
+   "change_kind": "design",
+   "date": "2026-10-09"
+  },
+  {
+   "version": "2.1.10",
+   "change_kind": "design",
+   "date": "2026-10-09"
+  },
+  {
+   "version": "2.1.11",
+   "change_kind": "design",
+   "date": "2026-10-09"
+  },
+  {
+   "version": "2.1.12",
+   "change_kind": "design",
+   "date": "2026-10-09"
+  },
+  {
+   "version": "2.1.13",
+   "change_kind": "design",
+   "date": "2026-10-09"
+  },
+  {
+   "version": "2.1.14",
+   "change_kind": "design",
+   "date": "2026-10-10"
+  },
+  {
+   "version": "2.1.15",
+   "change_kind": "design",
+   "date": "2026-10-10"
+  },
+  {
+   "version": "2.2.0",
+   "change_kind": "specification",
+   "date": "2026-10-10"
+  },
+  {
+   "version": "2.3.0",
+   "change_kind": "specification",
+   "date": "2026-10-10"
+  },
+  {
+   "version": "2.4.0",
+   "change_kind": "specification",
+   "date": "2026-10-10"
+  },
+  {
+   "version": "2.5.0",
+   "change_kind": "specification",
+   "date": "2026-10-11"
+  },
+  {
+   "version": "2.5.1",
+   "change_kind": "design",
+   "date": "2026-10-11"
+  },
+  {
+   "version": "2.5.2",
+   "change_kind": "design",
+   "date": "2026-10-11"
+  },
+  {
+   "version": "2.5.3",
+   "change_kind": "design",
+   "date": "2026-10-12"
+  },
+  {
+   "version": "2.5.4",
+   "change_kind": "design",
+   "date": "2026-10-12"
+  },
+  {
+   "version": "2.5.5",
+   "change_kind": "design",
+   "date": "2026-10-12"
+  },
+  {
+   "version": "2.5.6",
+   "change_kind": "design",
+   "date": "2026-10-12"
+  },
+  {
+   "version": "2.5.7",
+   "change_kind": "design",
+   "date": "2026-10-12"
+  },
+  {
+   "version": "2.5.8",
+   "change_kind": "design",
+   "date": "2026-10-12"
+  },
+  {
+   "version": "2.6.0",
+   "change_kind": "specification",
+   "date": "2026-10-13"
+  },
+  {
+   "version": "2.6.1",
+   "change_kind": "design",
+   "date": "2026-10-13"
+  },
+  {
+   "version": "2.6.2",
+   "change_kind": "design",
+   "date": "2026-10-13"
+  },
+  {
+   "version": "2.6.3",
+   "change_kind": "design",
+   "date": "2026-10-13"
+  },
+  {
+   "version": "2.6.4",
+   "change_kind": "design",
+   "date": "2026-10-13"
+  },
+  {
+   "version": "2.6.5",
+   "change_kind": "design",
+   "date": "2026-10-13"
+  },
+  {
+   "version": "2.7.0",
+   "change_kind": "specification",
+   "date": "2026-10-14"
+  },
+  {
+   "version": "2.8.0",
+   "change_kind": "specification",
+   "date": "2026-10-15"
+  },
+  {
+   "version": "2.9.0",
+   "change_kind": "specification",
+   "date": "2026-10-16"
+  },
+  {
+   "version": "2.10.0",
+   "change_kind": "specification",
+   "date": "2026-10-16"
+  },
+  {
+   "version": "2.11.0",
+   "change_kind": "specification",
+   "date": "2026-10-17"
+  },
+  {
+   "version": "2.11.1",
+   "change_kind": "design",
+   "date": "2026-10-20"
+  },
+  {
+   "version": "2.11.2",
+   "change_kind": "design",
+   "date": "2026-10-21"
+  },
+  {
+   "version": "2.11.3",
+   "change_kind": "design",
+   "date": "2026-10-21"
+  },
+  {
+   "version": "2.11.4",
+   "change_kind": "design",
+   "date": "2026-10-21"
+  },
+  {
+   "version": "2.11.5",
+   "change_kind": "design",
+   "date": "2026-10-22"
+  },
+  {
+   "version": "2.12.0",
+   "change_kind": "specification",
+   "date": "2026-10-22"
+  },
+  {
+   "version": "2.12.1",
+   "change_kind": "design",
+   "date": "2026-10-22"
+  },
+  {
+   "version": "2.13.0",
+   "change_kind": "specification",
+   "date": "2026-10-23"
+  },
+  {
+   "version": "2.14.0",
+   "change_kind": "specification",
+   "date": "2026-10-23"
+  },
+  {
+   "version": "2.14.1",
+   "change_kind": "design",
+   "date": "2026-10-23"
+  },
+  {
+   "version": "2.14.2",
+   "change_kind": "design",
+   "date": "2026-10-23"
+  },
+  {
+   "version": "2.14.3",
+   "change_kind": "design",
+   "date": "2026-10-24"
+  },
+  {
+   "version": "2.14.4",
+   "change_kind": "design",
+   "date": "2026-10-24"
+  },
+  {
+   "version": "2.14.5",
+   "change_kind": "design",
+   "date": "2026-10-24"
+  },
+  {
+   "version": "2.14.6",
+   "change_kind": "design",
+   "date": "2026-10-24"
+  },
+  {
+   "version": "2.14.7",
+   "change_kind": "design",
+   "date": "2026-10-26"
+  },
+  {
+   "version": "2.14.8",
+   "change_kind": "design",
+   "date": "2026-10-26"
+  },
+  {
+   "version": "2.14.9",
+   "change_kind": "design",
+   "date": "2026-10-26"
+  },
+  {
+   "version": "2.14.10",
+   "change_kind": "design",
+   "date": "2026-10-27"
+  },
+  {
+   "version": "2.15.0",
+   "change_kind": "specification",
+   "date": "2026-10-27"
+  },
+  {
+   "version": "2.16.0",
+   "change_kind": "specification",
+   "date": "2026-10-27"
+  },
+  {
+   "version": "2.17.0",
+   "change_kind": "specification",
+   "date": "2026-10-27"
+  },
+  {
+   "version": "2.18.0",
+   "change_kind": "specification",
+   "date": "2026-10-28"
+  },
+  {
+   "version": "2.19.0",
+   "change_kind": "specification",
+   "date": "2026-10-28"
+  },
+  {
+   "version": "2.19.1",
+   "change_kind": "design",
+   "date": "2026-10-28"
+  },
+  {
+   "version": "2.19.2",
+   "change_kind": "design",
+   "date": "2026-10-29"
+  },
+  {
+   "version": "2.19.3",
+   "change_kind": "design",
+   "date": "2026-10-29"
+  },
+  {
+   "version": "2.19.4",
+   "change_kind": "design",
+   "date": "2026-10-29"
+  },
+  {
+   "version": "2.19.5",
+   "change_kind": "design",
+   "date": "2026-10-30"
+  },
+  {
+   "version": "2.19.6",
+   "change_kind": "design",
+   "date": "2026-10-30"
+  },
+  {
+   "version": "2.20.0",
+   "change_kind": "specification",
+   "date": "2026-10-30"
+  },
+  {
+   "version": "2.20.1",
+   "change_kind": "design",
+   "date": "2026-10-30"
+  },
+  {
+   "version": "2.21.0",
+   "change_kind": "specification",
+   "date": "2026-10-30",
+   "summary": "Rewrite the specification and design books from the current code as Markdown; keep only the current baseline in the tree (earlier versions via tags); neutral example values; retire the v1.1 contracts. Fixes: kept protection plans count in the portfolio stress limit; console next-page cursors, stale panels after a failed request and judgment-page export; oversized provider responses are delivery-unknown."
+  },
+  {
+   "version": "2.21.1",
+   "change_kind": "design",
+   "date": "2026-10-31",
+   "summary": "Strategy store: a failed binding query reports STORE_UNAVAILABLE instead of OBJECT_BINDING_CHANGED; only a missing or different binding is a binding change."
+  },
+  {
+   "version": "2.22.0",
+   "change_kind": "specification",
+   "date": "2026-10-31",
+   "summary": "Application instance: when no new batch may open (risk fraction not above zero, or every hard stop beyond the insurance stop), the still-valid initial-distance directive is withdrawn by a newer one without a risk fraction, so the strategy layer opens no batch from the old one. Documentation describes local configuration, prompts and credentials in plain terms; unused test fixtures removed."
+  },
+  {
+   "version": "3.0.0",
+   "change_kind": "framework",
+   "date": "2026-10-31",
+   "summary": "Layers become an abstract dependency order registered in doc/layers.json: trading, strategy, application and operations, each holding any number of modules and specs. The web console and model access move to the operations layer (src/factorforge/operations). The application module is renamed soxl. The unused event-analysis path and the watchlist are removed from the application, its read API and the console; the application now provides news judgment, stop and position management and scheduled calendars."
+  },
+  {
+   "version": "3.0.1",
+   "change_kind": "design",
+   "date": "2026-10-31",
+   "summary": "Calendar worker: a Treasury auction listed without an auction date yet no longer invalidates the whole page and stops the schedule update; it is skipped until the date is published."
+  },
+  {
+   "version": "3.1.0",
+   "change_kind": "specification",
+   "date": "2026-10-31",
+   "summary": "The application specification drops requirements that its code never implemented (product and price handling, quota and account-protection duplicates of the trading layer, restart verification, model budget, self-granted eligibility) and the matching acceptance rows; a prompt-file acceptance test is added. Contribution rules now require a requirement change to ship with its code and tests in the same pull request."
+  },
+  {
+   "version": "3.2.0",
+   "change_kind": "specification",
+   "date": "2026-10-31",
+   "summary": "Trading layer: a starting executor takes over an expired lease by itself when it can prove the previous holder's process is gone (host rebooted, or the process exited in the same boot), so a host reboot no longer leaves executors waiting for a manual fence. Without that proof the manual fence is still required. Takeover evidence is stored with the lease and audited."
+  },
+  {
+   "version": "3.3.0",
+   "change_kind": "specification",
+   "date": "2026-11-01",
+   "summary": "Web console: the market chart on the dynamic page can show 24 hours, 3 days, 7 days or all history. Longer ranges read the trading layer's 5-minute final bars page by page and merge only complete buckets into coarser bars in the browser; a bucket with a missing bar is not drawn. The capabilities response now carries max_limit so the browser pages within the configured limit."
+  },
+  {
+   "version": "3.4.0",
+   "change_kind": "specification",
+   "date": "2026-11-01",
+   "summary": "Web console: on the dynamic page, the judgment arrows and the entry/exit squares on the market chart now cover the chart's selected range instead of only the last 72 hours, and the page says so when there is no position and therefore no stop lines."
+  },
+  {
+   "version": "3.5.0",
+   "change_kind": "specification",
+   "date": "2026-11-02",
+   "summary": "Trading layer: an executor whose lease lapsed because it was itself blocked (a slow venue call, a stalled host) renews it and keeps running, as long as nobody took the lease and the epoch was not isolated. Before, the loop renewal treated its own lapsed lease as a previous executor that was not isolated and exited. A different holder, a newer epoch or an isolated epoch still stops the executor with EXECUTOR_LEASE_LOST."
+  },
+  {
+   "version": "3.5.1",
+   "change_kind": "design",
+   "date": "2026-11-05",
+   "summary": "Trading layer: the protection and executor workers and the venue write fence now pass the same lease rule as the loop renewal. Before, they asserted a strictly valid lease, so when a venue call blocked the loop for more than a minute the executor's own lapsed lease was reported as EXECUTOR_LEASE_LOST and the executor exited, against S1-012. The fence now renews the lease in the run transaction before the change or venue call; a different holder, a newer epoch or an isolated epoch still stops the executor."
+  },
+  {
+   "version": "3.6.0",
+   "change_kind": "specification",
+   "date": "2026-11-05",
+   "summary": "Strategy layer: when the trading layer raises the owner epoch because the object's own venue protection order filled, and the position and pending quantity are flat, the run is normal and the target is blocked only for that review, the object adopts the new epoch and leaves recovery, with an OWNER_EPOCH_ADOPTED audit. Before, no path adopted the new epoch, so after one venue stop the object stayed in recovery and could never add risk again. External facts and any other epoch change still need review, and the re-entry gate after a stop still applies."
+  },
+  {
+   "version": "3.6.1",
+   "change_kind": "design",
+   "date": "2026-11-05",
+   "summary": "SOXLUSDT instance: the position manager writes a batch's OPEN record before it saves its state. When that save was lost, every later cycle opened the same position cycle again at a new time and failed on DYNAMIC_RECORD_CONFLICT, so the batch's close stop and trailing stop were no longer managed. The manager now restores the batch from the OPEN record before reading candles."
+  },
+  {
+   "version": "3.7.0",
+   "change_kind": "specification",
+   "date": "2026-11-06",
+   "summary": "Web console: the browser now has two pages with an instance switch at the top left. The live pipeline page draws the modules from news to the account with a live health and one sentence each, and opens a module's details and current parameters on click. The market and trades page shows the totals, the chart with stops and judgment marks, the current conviction with the share of each active judgment in the pool (hover shows the judgment and its news), the trades rebuilt from fills with volume, notional and realized or unrealized P&L and ratio, and the judgment and action records folded by default. The other views stay as read and export APIs. Built with Ant Design and React Flow; light and dark display."
+  },
+  {
+   "version": "3.7.1",
+   "change_kind": "design",
+   "date": "2026-11-06",
+   "summary": "Web console: the chart's open and close squares and the average-entry line come from the trading layer's fills and position, so a new position shows at once instead of after the instance records its batch. A narrow chart opens on the latest bars with the newest at the right edge instead of squeezing the whole day into a phone screen, and the instance switch no longer leaves a sticky tooltip on touch screens."
+  },
+  {
+   "version": "3.7.2",
+   "change_kind": "design",
+   "date": "2026-11-06",
+   "summary": "Strategy layer: a pre-event reduce whose target delivery is rejected is issued again at the same quantity in later cycles of the window until the position reaches it. Before, the schedule was marked handled when the reduce was decided, so a rejected delivery left the full position held into the event."
+  },
+  {
+   "version": "3.7.3",
+   "change_kind": "design",
+   "date": "2026-11-09",
+   "summary": "Strategy layer: command idempotency records stay in the state for 24 hours and then move to an append-only archive that replays still read, so a late replay returns the original result as before. The records had no retention, so the stored state, which a single read must keep under 16 MiB, grew with every command."
+  },
+  {
+   "version": "3.7.4",
+   "change_kind": "design",
+   "date": "2026-11-10",
+   "summary": "Strategy layer: a target the trading layer refuses only because its expected_version went stale is prepared again from a fresh snapshot and sent up to three times in the same delivery pass. Before, it waited for the next decision cycle, so a changed target could be held back by one or more cycles while the run's version kept moving."
+  },
+  {
+   "version": "3.7.5",
+   "change_kind": "design",
+   "date": "2026-11-11",
+   "summary": "Trading layer: when the combination check cannot be computed because a mark, rate or rule is unavailable (for example during a market-data gap), the account gate no longer adds a persistent PASSIVE_ risk lock; risk increases already fail for the same reason. A lock an earlier version added this way is removed at the next gate, and a run it alone locked returns to NORMAL when the resume conditions hold, otherwise to RECOVERY_CHECK. Before, a short data gap left the run RISK_LOCKED with no way back."
+  },
+  {
+   "version": "3.8.0",
+   "change_kind": "specification",
+   "date": "2026-11-11",
+   "summary": "Application layer: an optional price-state entry gate. Every hour the position manager computes price-only features from the last ten days of hourly closes and asks a registered typed-judgment model whether the market is in an uptrend, a downtrend or a range; the request names no instrument and no time. While flat, a new batch opens only when that state agrees with the direction, otherwise the initial stop directive is withdrawn until it does; open batches are not affected. When no fresh state is available the gate either blocks new batches or lets them open as without the gate, as registered. The read API and the console show the latest state and the gate decision; hourly states are recorded but not listed as actions. Unregistered instances behave as before."
+  },
+  {
+   "version": "3.8.1",
+   "change_kind": "design",
+   "date": "2026-11-11",
+   "summary": "All layers: initializing a shared schema no longer locks tables that running instances write to. Triggers, indexes, row security, policies and added columns are created only when missing instead of dropped and recreated, so a deploy or a new instance re-running initialization neither waits for nor deadlocks with the instances already writing."
+  },
+  {
+   "version": "3.8.2",
+   "change_kind": "design",
+   "date": "2026-11-12",
+   "summary": "Trading system: a run degraded because a close filled in parts returns to NORMAL once the position is flat, the venue conditional cleanup is confirmed and every protection for the instrument is closed. Before, a flat run stayed DEGRADED and refused every new order; the executor now also restores such a run on its next idle pass."
+  },
+  {
+   "version": "3.8.3",
+   "change_kind": "design",
+   "date": "2026-11-12",
+   "summary": "Storage: a connection pool without pool_max_conns in its DSN holds at most 3 connections, so all service processes on one host stay under the server's max_connections; before, pgx allowed one per CPU per process and a slow disk could exhaust every connection. Trading system: the market collector also reads candles from the newest one P1 accepted from it (at most CandleRetention back, the whole retention on its first round), so an outage longer than the lookback no longer leaves a permanent candle gap that marks prices MISSING."
+  },
+  {
+   "version": "3.8.4",
+   "change_kind": "design",
+   "date": "2026-11-13",
+   "summary": "Strategy framework: a decision's stored input keeps the trading snapshot's fills and funding incomes as a count and digest, like the bars and source decisions. Both lists are the run's whole history, so each retained decision grew with every trade and settlement; the input hash is still taken over the complete inputs and P1 keeps the rows."
+  },
+  {
+   "version": "3.8.5",
+   "change_kind": "design",
+   "date": "2026-11-14",
+   "summary": "Strategy framework: listing an object's stop directives takes scope=current, which returns the head directives and the last effective strategy stop in one page. SOXLUSDT instance: the position manager reads its effective stop that way instead of paging through the whole list, which keeps every superseded directive; after a month of initial-distance refreshes it exceeded the page budget, the effective stop went missing, and close-stop exits, baseline transfer and settled trailing stops stopped working."
+  },
+  {
+   "version": "3.9.0",
+   "change_kind": "specification",
+   "date": "2026-11-14",
+   "summary": "SOXLUSDT instance: the price-state entry gate (S3-035) can be registered for reversals only (scope = REVERSAL): a new batch on the side of the last batch held opens without it, while the first batch and every reversal still need the state to agree. Under either scope the gate now also decides a view that turned against the batch held, whose initial-distance directive would otherwise open the reversal ungated once the batch closed."
+  },
+  {
+   "version": "3.10.0",
+   "change_kind": "specification",
+   "date": "2026-11-15",
+   "summary": "Read access for replaying an order. Strategy framework: an object's risk batches and its decision history by time range, archived decisions included, each with the delivery state of its target (S2-024). SOXLUSDT instance: plan records list every initial stop plan sent and every hourly price state, which action records leave out (S3-032). Console: an order replay view reads these with the instance's actions, judgments and the trading fills (S4-024)."
+  },
+  {
+   "version": "3.11.0",
+   "change_kind": "specification",
+   "date": "2026-11-15",
+   "summary": "Console: the flow page draws the pipeline as nested block diagrams. A click shows a module's inputs, processing and outputs for the selected round; a double click opens the next level, down to function pages with the formula, the round's numbers and the function that runs it. The derivation of the opening quantity is expanded to single operations using the framework's sizing values. Below the diagram, a timeline with event nodes and the list of orders (risk batches): a closed order plays from the decision that opened it to its close, the open one follows the latest round (S4-022)."
+  },
+  {
+   "version": "3.12.0",
+   "change_kind": "specification",
+   "date": "2026-11-15",
+   "summary": "SOXLUSDT instance: the status still gives the next initial plan and the latest price state, which S3-032 had stopped stating when plan records were added (S3-032)."
+  },
+  {
+   "version": "3.12.1",
+   "change_kind": "design",
+   "date": "2026-11-15",
+   "summary": "Strategy framework: the batch list gives an open batch a null closed_at instead of the zero time, which the console projection refused, leaving the order list empty while a batch was open (S2-024). Console: the flow page uses the full window width and the diagram fills the window height (S4-022)."
+  },
+  {
+   "version": "3.13.0",
+   "change_kind": "specification",
+   "date": "2026-11-15",
+   "summary": "Console: the open order in the flow page order list shows the account floating P&L from the trading layer and the R it makes of the batch budget, marked as floating (S4-022). The order replay reads decisions at most 200 per page and halves the page when a page exceeds the console response budget, so replays of objects with large decision snapshots load (S4-024)."
+  },
+  {
+   "version": "3.14.0",
+   "change_kind": "specification",
+   "date": "2026-11-15",
+   "summary": "SOXLUSDT instance: the plan records contract allows null probabilities, which every initial plan has; the console refused the whole plans page and no order replay loaded (S3-032, S4-024). Console: a function page lists its inputs, formula and outputs before an order is loaded, with dashes for the numbers (S4-022)."
+  },
+  {
+   "version": "3.15.0",
+   "change_kind": "specification",
+   "date": "2026-11-15",
+   "summary": "Strategy framework: each decision in the decision history carries the inputs a sizing replay reads (equity, object price, pool quality and number of contributions) instead of the full input snapshot, which the console projection does not forward (S2-024). Console: the order replay reads these inputs, so the unit quantity of each round is recomputed in the console (S4-024)."
+  },
+  {
+   "version": "3.15.1",
+   "change_kind": "design",
+   "date": "2026-11-15",
+   "summary": "Console: the order replay recomputes the unit quantity from the decision at the batch opening time, where P2 sized it, and from the initial plan of the stop directive that decision names, which can be older than the latest plan sent; the recomputed quantity matches the batch record (S4-024)."
+  },
+  {
+   "version": "3.15.2",
+   "change_kind": "design",
+   "date": "2026-11-15",
+   "summary": "Strategy framework: a query process reads its instance state once in the background at start, so the first query does not pay for decoding the whole sentiment ledger, and a ledger read that stops partway keeps the rows it decoded for the next read."
+  },
+  {
+   "version": "3.16.0",
+   "change_kind": "specification",
+   "date": "2026-11-16",
+   "summary": "SOXLUSDT application: the risk-fraction cap of S3-027 is a registered value (max_risk_fraction, 0 to 1) instead of a fixed 2%; an instance that registers none keeps 2%."
+  },
+  {
+   "version": "3.16.1",
+   "change_kind": "design",
+   "date": "2026-11-16",
+   "summary": "Strategy framework: when a position stop not yet applied by the trading layer goes out together with an add, its exchange stop covers the whole target instead of the current position, so the trading layer no longer refuses the add and the stop update for a cover below the opening."
+  },
+  {
+   "version": "3.16.2",
+   "change_kind": "design",
+   "date": "2026-11-18",
+   "summary": "Strategy framework: a close-stop exit already delivered but not yet filled keeps the zero target on later cycles while its batch is open and the request is valid, instead of the next cycle resizing the batch over it and the exit lapsing unexecuted."
+  },
+  {
+   "version": "3.16.3",
+   "change_kind": "design",
+   "date": "2026-11-18",
+   "summary": "SOXL application: when a judgment's framework writes are interrupted part-way, the retractions already written are kept, so the retry continues after them instead of rewriting the whole chain; a long invalidation on a large framework state no longer times out every round and stalls judgment processing."
+  },
+  {
+   "version": "3.17.0",
+   "change_kind": "specification",
+   "date": "2026-11-18",
+   "summary": "Model access: a new claude-cli provider generates text through the operator's signed-in official Claude program, run once headless with no tools, customizations or saved session; the answer must come from the requested model alone, and failures after start are delivery-unknown."
+  },
+  {
+   "version": "3.17.1",
+   "change_kind": "design",
+   "date": "2026-11-18",
+   "summary": "Model access supports Linux and macOS only: Windows code paths, Windows environment variables and the Windows CI job are removed; behavior on Linux is unchanged."
+  },
+  {
+   "version": "3.17.2",
+   "change_kind": "design",
+   "date": "2026-11-18",
+   "summary": "A delivery-unknown target whose new risk was revoked is settled as expired once past its expiry, instead of blocking new risk on the object indefinitely."
+  },
+  {
+   "version": "3.17.3",
+   "change_kind": "design",
+   "date": "2026-11-19",
+   "summary": "The trading store reuses the run snapshot it last read or wrote while the stored row version is unchanged, and checks and rebuilds projections only when a transaction writes; idle polls no longer reparse the whole snapshot in the database."
+  },
+  {
+   "version": "3.17.4",
+   "change_kind": "design",
+   "date": "2026-11-19",
+   "summary": "The strategy store encodes state without intermediate maps and without the ledger, writes only the state row that changed, and reuses the state it last read or wrote while both rows keep their version; ledger verification checks only rows after the prefix it last accepted; the trading snapshot memoizes instrument-key digests; the internal-matching executor renews its lease in the tick's fence instead of a separate transaction."
+  },
+  {
+   "version": "3.17.5",
+   "change_kind": "design",
+   "date": "2026-11-19",
+   "summary": "The strategy store decodes state only from the database's text, so the per-field decode memo keeps hitting after this process writes; ledger verification matches its verified prefix by value; the trading snapshot indexes target audit rows once instead of scanning them for every fill."
+  },
+  {
+   "version": "3.17.6",
+   "change_kind": "design",
+   "date": "2026-11-19",
+   "summary": "Read-only trading views of an unchanged run share one decoded aggregate instead of decoding the whole snapshot for every query; View callbacks must not modify the run, and Read returns a private copy."
+  },
+  {
+   "version": "3.18.0",
+   "change_kind": "specification",
+   "date": "2026-11-19",
+   "summary": "A judgment's confirmed invalidation clears the active judgment chain, and the baseline, only when the previous judgment the model was shown held the same direction; the conditions of a FLAT or opposite previous judgment say when to turn and no longer clear the chain."
+  },
+  {
+   "version": "3.18.1",
+   "change_kind": "design",
+   "date": "2026-11-20",
+   "summary": "An initial distance's close stop is measured from the position's average entry (entry ∓ close distance), the price the upper layer freezes its own close stop at, and stays frozen for the position cycle; the trigger-based form remains the fallback. Exit requests are checked against the same close stop the writer uses."
+  },
+  {
+   "version": "3.18.2",
+   "change_kind": "design",
+   "date": "2026-11-20",
+   "summary": "A request refused for unverified operational health records the health issues found when the refusal is written (health_issues), so the refusal can be explained afterwards."
+  },
+  {
+   "version": "3.18.3",
+   "change_kind": "design",
+   "date": "2026-11-20",
+   "summary": "Venue account reconciliation counts a wallet difference once: the equity side starts from the run's cash, so a wallet difference within tolerance no longer adds to the position valuation difference and raises EXTERNAL_ACCOUNT_DIFFERENCE."
+  },
+  {
+   "version": "3.19.0",
+   "change_kind": "specification",
+   "date": "2026-11-21",
+   "summary": "The console gains an instance settings page: every viewable instance side by side with its purpose, judgment source and registered settings, values that differ from most instances marked. The P3 status carries the registered settings (new purpose field), and P2 publishes the object's policy with its effective composition."
+  },
+  {
+   "version": "3.20.0",
+   "change_kind": "specification",
+   "date": "2026-11-27",
+   "summary": "Re-entry after a stop can be registered per instance (S3-036): under SAME_DIRECTION the first judgment after the stop in the stopped direction and the current chain is injected even when S3-025 would only record it, so the framework re-entry gate opens; the price-state gate gains REENTRY and REVERSAL_REENTRY scopes so a re-entry can optionally wait for an agreeing price state."
+  },
+  {
+   "version": "3.20.1",
+   "change_kind": "design",
+   "date": "2026-11-27",
+   "summary": "A hold (no-trade band, unit band, adjustment interval or cooldown) keeps the live trading-layer target, so an opening the trading layer accepted but has not ordered yet is no longer taken back by the next cycle. A directive-sized opening measures its loss from the worse of the sample and the opening-side quote and leaves 1% of the object loss budget, so the trading layer no longer refuses it with TRADE_RISK_LIMIT for a few ticks of drift."
+  },
+  {
+   "version": "4.0.0",
+   "change_kind": "framework",
+   "date": "2026-11-27",
+   "summary": "New operations-layer module P6 (operations agent, S6): a supervisor sweeps every registered instance and the host on an interval against numbered rules with written-out benign exceptions, keeps merged check records and opens one issue per rule source; a stdio MCP service offers observation tools (instance settings and differences, live status with rule hits, batches, fills, decision history, judgments, actions, judgment accuracy by horizon, direction and confidence) and record tools (issues with a manager/developer state machine where closing carries the owner's words, patrol reports, owner decisions, exclusion segments) by profile; all reads go through the lower layers' public GET routes."
+  },
+  {
+   "version": "4.1.0",
+   "change_kind": "specification",
+   "date": "2026-11-27",
+   "summary": "Operations agent restart grace: a unit counts as just started from the time it last left the inactive state and as just changed from its state change time, so services still running their start-up step after a deploy restart are no longer reported as down; the grace is 180 seconds (executor start-up retries) and structured log alerts from a unit started within the grace before the window are not counted. Rules version 2."
+  },
+  {
+   "version": "4.1.1",
+   "change_kind": "design",
+   "date": "2026-11-27",
+   "summary": "Operations agent: a service that entered any non-running state (starting, stopping, failed awaiting its automatic restart) less than 180 seconds ago is no longer reported as down, so a deploy restart that briefly fails a unit on stop is quiet (rules version 3); empty record lists encode as [] instead of null."
+  }
+ ]
+}

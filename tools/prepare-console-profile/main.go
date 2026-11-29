@@ -1,0 +1,20 @@
+// 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+package main
+
+import (
+	"flag"
+	"fmt"
+	"github.com/AceNanako0721/Factorforge/src/factorforge/operations/console/config"
+	"os"
+)
+
+func main() {
+	canonical := flag.String("config", "config/config.toml", "canonical private configuration")
+	out := flag.String("out", "runtime/console/profile.json", "exclusive private derived profile")
+	flag.Parse()
+	if e := config.Prepare(*canonical, *out); e != nil {
+		fmt.Fprintln(os.Stderr, "CONSOLE_PROFILE_PREPARATION_FAILED")
+		os.Exit(1)
+	}
+	fmt.Println("OK: private console-only profile created")
+}

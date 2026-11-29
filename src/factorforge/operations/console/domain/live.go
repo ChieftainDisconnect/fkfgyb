@@ -1,0 +1,19 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+package domain
+
+import "time"
+
+// MarketEvent is one accepted public market message (S4-019).
+// Prices stay decimal strings; nothing here is an accounting fact.
+type MarketEvent struct {
+	At    time.Time
+	Price string     // set for a mark price update
+	Kline *LiveKline // set for a kline update
+}
+
+// LiveKline is the bar currently forming (or just finished) at the venue.
+type LiveKline struct {
+	OpenAt, CloseAt        time.Time
+	Open, High, Low, Close string
+	Final                  bool
+}

@@ -1,0 +1,194 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Format template only. Copy to config/config.toml; never commit that copy.
+schema_version = 1
+mode = "mock"
+
+[runtime]
+environment = "SIM"
+instance_id = "soxl"
+
+[services]
+trading_api_url = ""
+framework_api_url = ""
+exchange_api_url = ""
+database_url = ""
+execution_database_url = ""
+
+[credentials]
+exchange_api_key = ""
+exchange_api_secret = ""
+trading_api_token = ""
+framework_api_token = ""
+
+[application.read_api]
+environment = ""
+instance_id = ""
+token = ""
+principal_id = ""
+authorization_version = ""
+host = ""
+port = 0
+timeout_seconds = 0
+query_default_limit = 0
+query_max_limit = 0
+query_max_records = 0
+query_max_state_bytes = 0
+query_cursor_age_seconds = 0
+query_cursor_key = ""
+dynamic_database_url = ""
+
+# Console-only profile is derived locally; users/bindings contain only local
+# password hashes, authorized selections and scoped public read identities.
+[console]
+schema_version = 0
+origin = ""
+host = ""
+port = 0
+tls_cert_file = ""
+tls_key_file = ""
+static_dir = ""
+fixture_only = false
+session_seconds = 0
+challenge_seconds = 0
+rate_window_seconds = 0
+cursor_seconds = 0
+timeout_seconds = 0
+refresh_seconds = 0
+max_retries = 0
+max_attempts = 0
+max_sessions = 0
+max_challenges = 0
+max_bytes = 0
+max_records = 0
+default_limit = 0
+max_limit = 0
+max_pages = 0
+max_hash_iterations = 0
+cursor_key = ""
+users = []
+trusted_peers = []
+bindings = []
+
+[console.live_market]
+enabled = false
+url = ""
+interval = ""
+stale_seconds = 0
+heartbeat_seconds = 0
+idle_seconds = 0
+max_streams = 0
+
+[application.calendar]
+environment = ""
+instance_id = ""
+object_id = ""
+assets_file = ""
+framework_url = ""
+framework_token = ""
+timeout_seconds = 0
+max_bytes = 0
+max_pages = 0
+sec_user_agent = ""
+
+[application.storage]
+environment = ""
+instance_id = ""
+admin_database_url = ""
+
+[trading]
+adapter = "mock"
+allow_live = false
+account_id = ""
+principal_id = ""
+permissions = []
+storage_path = ""
+account_currency = ""
+reconciliation_tolerance = ""
+# Populate from registered policy/cost records, never production defaults.
+account_policy = {}
+cost_model = {}
+
+[trading.runtime_health]
+storage_path = ""
+clock_probe_url = ""
+timeout_seconds = 0
+
+[trading.signed_transport]
+recv_window_ms = 0
+request_budget = 0
+priority_request_reserve = 0
+budget_window_seconds = 0
+timeout_seconds = 0
+poll_seconds = 0
+request_weights = {}
+
+[trading.live_readiness]
+account_id = ""
+approved_endpoint = ""
+valid_until = ""
+policy_version = ""
+account_probe_ref = ""
+ordinary_probe_ref = ""
+protection_probe_ref = ""
+egress_isolation_ref = ""
+official_runbook_exercise_ref = ""
+risk_calibration_ref = ""
+operator_id = ""
+reviewer_id = ""
+approved_instrument_versions = {}
+overlapping_protections = false
+atomic_protection_modify = false
+
+# P2 scoped API access only. Exchange/model credentials are not used by P2.
+[strategy]
+environment = ""
+instance_id = ""
+public_database_url = ""
+worker_database_url = ""
+migration_database_url = ""
+initial_registry = {}
+trading_api_url = ""
+trading_api_token = ""
+public_token = ""
+workload_token = ""
+public_identity = {}
+workload_identity = {}
+public_host = ""
+public_port = 0
+internal_host = ""
+internal_port = 0
+public_api_url = ""
+internal_api_url = ""
+timeout_seconds = 0
+candle_interval = ""
+history_seconds = 0
+worker_poll_seconds = 0
+replay_clock = ""
+query_default_limit = 0
+query_max_limit = 0
+query_max_records = 0
+query_cursor_age_seconds = 0
+query_cursor_key = ""
+
+# BEGIN FACTORFORGE MODEL ACCESS
+[model_access]
+enabled = false
+api_base_url = ""
+api_key = ""
+prompt_file = ""
+timeout_seconds = 0
+login_timeout_seconds = 0
+max_input_bytes = 0
+max_output_bytes = 0
+max_line_bytes = 0
+budget_window_seconds = 0
+api_max_requests = 0
+chatgpt_max_requests = 0
+# Local request budgets: 0 = unlimited, positive = opt-in windowed cap.
+# A positive cap requires a positive budget_window_seconds.
+claude_cli_path = ""
+antigravity_cli_path = ""
+omp_max_requests = 0
+omp_browser_path = ""
+state_json = ""
+# END FACTORFORGE MODEL ACCESS
